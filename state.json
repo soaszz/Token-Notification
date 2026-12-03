@@ -1,15 +1,15 @@
 {
-  "lastCheckedAt": 1796296521,
+  "lastCheckedAt": 1796296831,
   "lastError": null,
   "planType": "edu",
   "primary": {
-    "resetsAt": 1796314527,
+    "resetsAt": 1796314837,
     "usedPercent": 0,
     "windowDurationMins": 300
   },
   "schema": 1,
   "secondary": {
-    "resetsAt": 1796901327,
+    "resetsAt": 1796901637,
     "usedPercent": 0,
     "windowDurationMins": 10080
   }
